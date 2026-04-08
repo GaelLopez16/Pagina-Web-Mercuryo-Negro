@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicio</title>
+    <link rel="stylesheet" href="servicio.css">
+    <link rel="icon" href="Imagenes/Captura de pantalla 2026-03-20 090850.png">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="header-container">
+        <img src="Imagenes/Captura de pantalla 2026-03-20 090850.png" alt="Mercuryo Negro Logo">
+        <h1>MERCURYO NEGRO</h1>
+    </div>
+</header>
+
+
+<main>
+<!-- PROCESO -->
+ <section class="process">
+    <h2>PROCESO PARA TATUARTE</h2>
+    <ul>
+        <li>
+            <span>1.</span>
+            Consulta - Discutimos tu idea y evaluamos el diseño
+        </li>
+        
+        <li>
+            <span>2.</span>
+            Diseño - Creamos el boceto único para tu tatuaje
+        </li>
+        
+        <li>
+            <span>3.</span>
+            Tatuaje - Ejecutamos el arte con precisión y cuidado
+        </li>
+        
+        <li>
+            <span>4.</span>
+            Cuidado - Te guiamos en el proceso de cicatrización
+        </li>
+    </ul>
+</section>
+
+
+<!-- CUIDADOS -->
+<section class="aftercare">
+    <h2>CUIDADOS DEL TATUAJE</h2>
+    <ul>
+        <li>• Mantener limpio el tatuaje con agua y jabón neutro</li>
+        <li>• Aplicar crema hidratante recomendada por el artista</li>
+        <li>• Evitar exposición directa al sol durante 4 semanas</li>
+        <li>• No rascar ni arrancar las costras que se formen</li>
+        <li>• Usar ropa holgada y transpirable en la zona</li>
+    </ul>
+</section>
+
+
+<!-- GALERIA -->
+<section class="gallery">
+    <h2>GALERÍA DE TRABAJOS</h2>
+    <div class="gallery-grid">
+        <div class="gallery-item">
+            <img src="Imagenes/c1.jpeg" alt="">
+        </div>
+        <div class="gallery-item">
+            <img src="Imagenes/c2.png" alt="">
+        </div>
+        <div class="gallery-item">
+            <img src="Imagenes/c3.jpeg" alt="">
+        </div>
+                <div class="gallery-item">
+            <img src="Imagenes/tattoo1.jpeg" alt="">
+        </div>
+        <div class="gallery-item">
+            <img src="Imagenes/tattoo2.jpeg" alt="">
+        </div>
+        <div class="gallery-item">
+            <img src="Imagenes/tattoo3.jpeg" alt="">
+        </div>
+                <div class="gallery-item">
+            <img src="Imagenes/tattoo4.jpeg" alt="">
+        </div>
+        <div class="gallery-item">
+            <img src="Imagenes/tattoo5.jpeg" alt="">
+        </div>
+        <div class="gallery-item">
+            <img src="Imagenes/tattoo6.jpeg" alt="">
+        </div>
+                <div class="gallery-item">
+            <img src="Imagenes/tattoo7.jpeg" alt="">
+        </div>
+        <div class="gallery-item">
+            <img src="Imagenes/tattoo8.jpeg" alt="">
+        </div>
+    </div>
+    <div class="lightbox" id="lightbox">
+        <span class="close">&times;</span>
+        <!-- Botón anterior -->
+        <span class="prev">&#10094;</span>
+        <!-- Imagen -->
+        <img class="lightbox-img" id="lightbox-img">
+        <!-- Botón siguiente -->
+        <span class="next">&#10095;</span>
+    </div>
+</section>
+</main>
+
+
+<!-- BOTON CONTACTO -->
+<a href="https://www.instagram.com/mercuryonegro_tattoo?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="contact-button">
+Reservar Turno →
+</a>
+
+<!--Script para abrir imagenes-->
+<script>
+
+const lightbox = document.getElementById("lightbox");
+const lightboxImg = document.getElementById("lightbox-img");
+const closeBtn = document.querySelector(".close");
+
+const images = document.querySelectorAll(".gallery-item img");
+
+const next = document.querySelector(".next");
+const prev = document.querySelector(".prev");
+
+let currentIndex = 0;
+
+
+// abrir imagen
+images.forEach((img, index) => {
+    img.addEventListener("click", () => {
+
+        lightbox.style.display = "flex";
+        lightboxImg.src = img.src;
+        currentIndex = index;
+
+    });
+});
+
+
+// cerrar
+closeBtn.addEventListener("click", () => {
+    lightbox.style.display = "none";
+});
+
+
+// siguiente
+next.addEventListener("click", () => {
+
+    currentIndex++;
+
+    if(currentIndex >= images.length){
+        currentIndex = 0;
+    }
+
+    lightboxImg.src = images[currentIndex].src;
+
+});
+
+
+// anterior
+prev.addEventListener("click", () => {
+
+    currentIndex--;
+
+    if(currentIndex < 0){
+        currentIndex = images.length - 1;
+    }
+
+    lightboxImg.src = images[currentIndex].src;
+
+});
+
+</script>
+</body>
+</html>

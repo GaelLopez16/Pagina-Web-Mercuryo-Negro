@@ -1,0 +1,178 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+/* Titulo y Presentacion */
+.contacto-intro {
+    padding: 100px 0;
+    background-image: linear-gradient(
+        rgba(0,0,0,0.6),
+        rgba(0,0,0,0.6)),
+    url("Imagenes/81d9019f0892460c8d27aa2ad136b1ef.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.logo {
+    width: 120px;   /* tamaño del logo */
+    margin-right: auto; /* lo mantiene a la izquierda */
+}
+
+.contacto-content {
+    text-align: center;
+}
+
+.contacto-content h1 {
+    font-size: 50px;
+    color: #FFFFFF;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.contacto-content p {
+    font-size: 16px;
+    color: #e0e0e0;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Informacion de Contacto */
+
+.contact-info {
+    padding: 100px 0;
+    background: linear-gradient(to right, #000000, #8B0000);
+}
+
+.contact-info-content {
+    text-align: center;
+}
+
+.contact-info-content h2 {
+    font-size: 45px;
+    color: white;
+    margin-bottom: 40px;
+}
+
+.info-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.info-item img {
+    width: 28px;
+}
+
+.info-item p {
+    color: white;
+    font-size: 18px;
+}
+
+/* Horarios Del Estudio */
+
+.horarios {
+    padding: 100px 0;
+    background-image: linear-gradient(
+        rgba(0,0,0,0.7),
+        rgba(0,0,0,0.7)),
+    url("Imagenes/pngtree-professional-tattooer-works-in-tattoo-parlor-salon-real-professional-photo-image_46107912.jpg"); /* tu imagen */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.horarios-content {
+    text-align: center;
+}
+
+.horarios-content h2 {
+    font-size: 50px;
+    color: #ffffff;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+}
+
+.horarios-lista p {
+    font-size: 18px;
+    color: #e0e0e0;
+    margin: 10px 0;
+}
+
+.horarios-lista span {
+    font-weight: 700;
+    color: #ff3b3b; /* rojo para destacar */
+}
+
+/* Responsive */
+
+@media (max-width: 991px) {
+
+    /* Titulo y Presentacion */
+    .contacto-intro {
+        padding: 60px 20px;
+    }
+
+    .contacto-content h1 {
+        font-size: 35px;
+    }
+
+    .contacto-content p {
+        font-size: 15px;
+        padding: 0 20px;
+    }
+
+    /* Informacion de Contacto */
+
+    .contact-info {
+        padding: 60px 20px;
+    }
+
+    .contact-info-content h2 {
+        font-size: 32px;
+    }
+
+    .info-item {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .info-item img {
+        width: 24px;
+    }
+
+    .info-item p {
+        font-size: 16px;
+    }
+
+    /* Horarios */
+
+    .horarios {
+        padding: 60px 20px;
+    }
+
+    .horarios-content h2 {
+        font-size: 35px;
+    }
+
+    .horarios-lista p {
+        font-size: 16px;
+    }
+}

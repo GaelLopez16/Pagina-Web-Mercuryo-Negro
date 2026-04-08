@@ -1,0 +1,456 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+text-decoration:none;
+list-style:none;
+}
+
+html,body{
+overflow-x:hidden;
+}
+
+body{
+font-family:"Poppins",sans-serif;
+}
+
+.container{
+max-width:1200px;
+margin:0 auto;
+padding:0 20px;
+}
+
+/* HEADER */
+
+.header{
+background-image:linear-gradient(
+rgba(0,0,0,0.7),
+rgba(0,0,0,0.7)),
+url(Imagenes/81d9019f0892460c8d27aa2ad136b1ef.jpg);
+background-position:center bottom;
+background-repeat:no-repeat;
+background-size:cover;
+min-height:70vh;
+display:flex;
+align-items:center;
+}
+
+.menu{
+position:absolute;
+top:0;
+left:0;
+right:0;
+display:flex;
+align-items:center;
+justify-content:space-between;
+}
+
+.logo{
+width:120px;
+margin-right:auto;
+}
+
+.menu .navbar ul li{
+position:relative;
+float:left;
+}
+
+.menu .navbar ul li a{
+font-size:18px;
+padding:20px;
+color:#FFFDFC;
+display:block;
+font-weight:600;
+}
+
+.menu .navbar ul li a:hover{
+color:red;
+}
+
+#menu{
+display:none;
+}
+
+.menu-icono{
+width:25px;
+}
+
+.menu label{
+cursor:pointer;
+display:none;
+}
+
+.header-content{
+text-align:center;
+margin-top:100px;
+}
+
+.header-content h1{
+font-size:75px;
+line-height:80px;
+color:#F9FAFC;
+text-transform:uppercase;
+margin-bottom:35px;
+}
+
+.header-content p{
+max-width:700px;
+margin:0 auto 25px auto;
+padding:0 20px;
+color:#C5C5C5;
+}
+
+.btn-1{
+display:inline-block;
+padding:11px 35px;
+background-color:red;
+color:#F9FAFC;
+text-transform:uppercase;
+}
+
+.btn-1:hover{
+background-color:rgb(224,48,48);
+}
+
+/* SECTION */
+
+.tattoo{
+padding:100px 0;
+background-color:lightgrey;
+position:relative;
+}
+
+.tatto-img{
+position:absolute;
+top:0;
+right:0;
+width:300px;
+z-index:-1;
+}
+
+.tattoo-content{
+text-align:center;
+}
+
+.tattoo-content h2{
+font-size:55px;
+line-height:70px;
+color:#323337;
+text-transform:uppercase;
+margin-bottom:15px;
+}
+
+.txt-p{
+max-width:800px;
+margin:0 auto 35px auto;
+padding:0 20px;
+color:#414247;
+}
+
+.tattoo-group{
+display:flex;
+justify-content:center;
+gap:40px;
+margin-bottom:50px;
+flex-wrap:wrap;
+}
+
+.tattoo-1{
+padding:0 25px;
+text-align:center;
+width:300px;
+}
+
+.tattoo-1 img{
+width:250px;
+height:250px;
+object-fit:cover;
+display:block;
+margin:0 auto;
+}
+
+.tattoo-1 h3{
+color:#323337;
+font-size:20px;
+margin-bottom:15px;
+}
+
+/* SERVICES */
+
+.services{
+background-image:linear-gradient(
+rgba(0,0,0,0.7),
+rgba(0,0,0,0.7)),
+url(Imagenes/general-2.jpg);
+background-position:center;
+background-repeat:no-repeat;
+background-size:cover;
+background-attachment:fixed;
+padding:100px 0;
+}
+
+.services-content{
+text-align:center;
+}
+
+.services-content h2{
+font-size:55px;
+line-height:70px;
+color:#F9FAFC;
+text-transform:uppercase;
+margin-bottom:50px;
+}
+
+.services-content p{
+max-width:800px;
+margin:0 auto 30px auto;
+padding:0 20px;
+color:#C5C5C5;
+}
+
+.services-group{
+display:flex;
+justify-content:center;
+gap:60px;
+flex-wrap:wrap;
+margin-bottom:50px;
+}
+
+.services-1 img{
+width:25px;
+margin-bottom:15px;
+}
+
+.services-1 h3{
+color:#EACCB3;
+font-size:18px;
+}
+
+/* GENERAL */
+
+.general{
+display:flex;
+flex-wrap:wrap;
+}
+
+.general-1{
+width:50%;
+padding:60px;
+background-color:#E1E2E6;
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+
+.general-2{
+background-image:url(Imagenes/general-2.jpg);
+background-position:center;
+background-repeat:no-repeat;
+background-size:cover;
+width:50%;
+min-height:400px;
+}
+
+.general-3{
+background-image:url(Imagenes/general-1.jpg);
+background-position:center;
+background-repeat:no-repeat;
+background-size:cover;
+width:50%;
+min-height:400px;
+}
+
+h2{
+font-size:45px;
+line-height:55px;
+color:#323337;
+text-transform:uppercase;
+margin-bottom:20px;
+}
+
+p{
+font-size:16px;
+color:#414247;
+margin:25px 0 45px 0;
+}
+
+/* BLOG */
+
+.blog-container{
+padding:100px 0;
+text-align:center;
+background-color:#dcdcdc;
+}
+
+.blog-container p{
+max-width:800px;
+margin:0 auto 40px auto;
+}
+
+.blog-content{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.blog-1{
+padding:15px 25px;
+max-width:300px;
+}
+
+.blog-1 img{
+width:100%;
+border-radius:15px;
+margin-bottom:15px;
+}
+
+.blog-1 h3{
+font-size:25px;
+color:#323337;
+}
+
+/* FOOTER */
+
+.footer{
+padding:100px 0;
+background-color:#000;
+}
+
+.footer-content{
+display:flex;
+justify-content:space-between;
+flex-wrap:wrap;
+gap:40px;
+}
+
+.link ul li{
+display:flex;
+align-items:center;
+gap:8px;
+}
+
+.link ul li img{
+width:20px;
+height:20px;
+}
+
+.link h3{
+font-size:18px;
+color:#F9FAFC;
+margin-bottom:15px;
+}
+
+.link a{
+font-size:16px;
+color:#C5C5C5;
+display:block;
+margin-bottom:15px;
+}
+
+.ubi{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.ubi img{
+width:25px;
+height:25px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:991px){
+
+.menu{
+padding:30px;
+}
+
+.menu label{
+display:block;
+}
+
+.menu .navbar{
+position:absolute;
+top:100%;
+left:0;
+right:0;
+background:#323337;
+display:none;
+}
+
+.menu .navbar ul li{
+width:100%;
+}
+
+#menu:checked ~ .navbar{
+display:block;
+}
+
+.header-content{
+padding:100px 20px;
+}
+
+.header-content h1{
+font-size:40px;
+line-height:45px;
+}
+
+.tattoo{
+padding:40px 20px;
+}
+
+.tattoo-group{
+flex-direction:column;
+align-items:center;
+}
+
+.tattoo-img{
+display:none;
+}
+
+.services{
+padding:40px 20px;
+}
+
+.services-group{
+flex-direction:column;
+align-items:center;
+}
+
+.general{
+flex-direction:column;
+}
+
+.general-1{
+width:100%;
+padding:30px;
+text-align:center;
+}
+
+.general-2,
+.general-3{
+display:none;
+}
+
+.blog-container{
+padding:40px 20px;
+}
+
+.blog-content{
+flex-direction:column;
+align-items:center;
+}
+
+.footer{
+padding:40px 20px;
+}
+
+.footer-content{
+flex-direction:column;
+text-align:center;
+}
+}
